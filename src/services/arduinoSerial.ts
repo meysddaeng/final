@@ -259,7 +259,7 @@ export async function connectArduino(): Promise<{ success: boolean; message: str
 
         // Verificar credenciales de Supabase
         console.log('🔑 Verificando conexión a Supabase...')
-        const { data: testData, error: testError } = await supabase
+        const { error: testError } = await supabase
             .from('system_config')
             .select('id')
             .limit(1)
